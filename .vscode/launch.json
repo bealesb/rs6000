@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug myGrid",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/myGrid",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "stopAtEntry": false,
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "preLaunchTask": "build myGrid"
+    }
+  ]
+}
